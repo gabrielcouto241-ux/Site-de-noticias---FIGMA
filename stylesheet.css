@@ -1,0 +1,280 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Faustina:wght@400;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inria+Serif:wght@300;400;700&display=swap');
+
+* {
+  padding: 0;
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Estilos para o Header */
+header {
+    background-color: #B1AF96;
+    display: flex;
+    height: 100px;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 80px;
+    padding-right: 80px;
+}
+
+.logo {
+    display: flex;
+    height: 45px;
+}
+
+header nav {
+    display: flex;
+    gap: 70px;
+}
+
+
+header nav a {
+    font-size: 16px;
+    font-weight: 600;
+    color: #769174;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.logo h1 {
+  font-size: 35px;
+}
+
+header nav {
+  display: flex;
+  gap: 70px;
+}
+
+header nav a:hover {
+    color: #ebedeb;
+}
+
+.icones-header {
+    display: flex;
+    gap: 7px;
+}
+
+.icones-header img {
+    height: 30px;
+}
+
+/* Fim dos estilos para o header */
+
+.Noticias-giro img{
+  width: 100px;
+
+
+}
+
+body {
+      background-color: #dedccc;
+}
+
+main {
+    padding-top: 30px;
+  padding-left: 80px;
+  padding-right: 80px;
+  display: flex;
+  gap: 40px;
+}
+
+.cor-verde {
+  color: #769174;
+  font-weight: 700;
+  font-family: "Inria Serif", serif;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.cor-preta {
+  color: #000000;
+  font-weight: 300;
+  font-family: "Inria Serif", serif;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* Estilo do bloco Giro (lista destacada com fundo arredondado e texto claro) */
+.Noticias-giro {
+  position: relative;
+  background-color: rgba(156, 153, 132, 0.88);
+  color: #ffffff;
+  padding: 16px 20px 14px 20px;
+  border-radius: 18px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.18);
+  margin-top: 20px;
+  width: 95%;
+}
+
+/* título colocado fora do quadrado, acima */
+.Noticias-giro h2.cor-verde {
+  position: absolute;
+  top: -34px;
+  left: 18px;
+  margin: 0;
+  padding: 0 px;
+  background: transparent;
+  z-index: 5;
+}
+
+.Noticias-giro ul {
+  list-style: disc inside;
+  padding-left: 12px;
+}
+
+.Noticias-giro li {
+  color: #fff;
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 1.2;
+  margin: 6px 0;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.Noticias-giro br { display: none; }
+
+/* Estilos para a PRIMEIRA section */
+.noticia-grupo h2 {
+  font-size: 20px;
+  line-height: 25x;
+  font-weight: 600;
+}
+
+
+main section:first-child {
+  width: 45%;
+  padding-right: 20px;
+  border-right: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+/* Aumenta a largura desta seção para dar mais espaço horizontal às manchetes */
+main section:nth-child(2) {
+  width: 30%;
+  padding: 0 10px;
+}
+
+main section:nth-child(3) {
+  width: 20%;
+  padding: 0 30px;
+}
+
+.noticia-grupo {
+  width: 32%;
+}
+
+.noticia-grupo img{
+  width: 100%;
+  border-radius: 10px;
+}
+
+.noticia-grupo h3 {
+  font-size: 15px;
+  font-weight: 500;
+  margin: 5px 0px;
+}
+
+.noticia-grupo h2{
+  font-family: "Inria Serif", serif;
+  font-size: px;
+}
+
+/* Alinha imagem e texto dentro de cada bloco NEWS */
+main section:nth-child(2) .noticia-grupo {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+}
+
+/* garante que as imagens laterais do NEWS mantenham largura fixa (as que usam fotos-lat) */
+main section:nth-child(2) .noticia-grupo img.fotos-lat {
+  width: 400px !important;
+  height: auto;
+  max-width: none;
+  border-radius: 10px;
+  display: block;
+}
+
+/* faz com que as manchetes fiquem com a mesma largura da imagem e alinhadas à esquerda */
+main section:nth-child(2) .noticia-grupo h1.cor-verde,
+main section:nth-child(2) .noticia-grupo h2.cor-preta {
+  width: 400px;
+  max-width: none;
+  text-align: left;
+  line-height: 1.15;
+  margin: 0;
+}
+
+
+#primeira-secao-noticias {
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px solid rgba(0, 0, 0, 0.1);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+  padding: 40px 0px;
+}
+
+#segunda-secao-noticias {
+  display: flex;
+  justify-content: space-between;
+  padding: 40px 0px;
+}
+
+/* FIM Estilos para a PRIMEIRA section */
+
+/* Estilos para a SEGUNDA secao */
+main section:nth-child(2) article {
+  width: 100%;
+  margin-bottom: 30px;
+}
+
+/* FIM Estilos para a SEGUNDA secao */
+
+/* Estilos para a TERCEIRA secao */
+main section:nth-child(3) article {
+  width: 100%;
+  margin-bottom: 30px;
+}
+
+/* FIM Estilos para a TERCEIRA secao */
+
+.img-news {
+  height: 100px;
+  border-radius: 10px;
+}
+
+/* imagens laterais (expandir horizontalmente sem crescer verticalmente) */
+.noticia-grupo img.fotos-lat {
+  width: 400px !important;      /* largura fixa conforme solicitado */
+  max-width: none;
+  height: auto;      /* mantém proporção original verticalmente */
+  object-fit: cover; /* corta as bordas se necessário */
+  display: block;
+  margin-right: -60px; /* empurra para a direita */
+}
+
+footer {
+  background-color: #B1AF96;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  padding: 40px 20px;
+  color: white;
+  font-weight: 600;
+  margin-top: 50px;
+}
+
+.footer-imagens {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+footer p{
+  font-size: 16px;
+  color: white;
+  font-weight: 400;
+  margin: 0;
+}
